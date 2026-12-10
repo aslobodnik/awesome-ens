@@ -25,6 +25,7 @@ A list of awesome ENS-related resources. PRs welcomed!
 - [3DNS](https://3dns.box/) – Tokenize and trade domains on-chain.
 - [ens.land](https://ens.land/) – Curated directory of ENS tools, wallets and marketplaces, with guides to buying, selling and checking .eth names.
 - [Fluidkey](https://www.fluidkey.com/) – ENS names that send each payment to a fresh private address.
+- [Buidl Now ENS Resolver](https://buidlnow.com/tools/ens-resolver) - Web tool that resolves ENS names to Ethereum addresses, part of an open-source set of Ethereum developer tools.
 
 ## DAO Resources
 
