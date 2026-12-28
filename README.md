@@ -25,6 +25,7 @@ A list of awesome ENS-related resources. PRs welcomed!
 - [3DNS](https://3dns.box/) – Tokenize and trade domains on-chain.
 - [ens.land](https://ens.land/) – Curated directory of ENS tools, wallets and marketplaces, with guides to buying, selling and checking .eth names.
 - [Fluidkey](https://www.fluidkey.com/) – ENS names that send each payment to a fresh private address.
+- [bb84.eth names](https://bb84.com/name) – Free ENS subnames (`yourname.bb84.eth`) claimed in the browser with a passkey: no gas, no yearly fee, resolved through CCIP-Read.
 
 ## DAO Resources
 
